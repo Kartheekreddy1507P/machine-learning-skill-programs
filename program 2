@@ -1,0 +1,122 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPZSQRlA63lVIIRwJ72JOI+",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Kartheekreddy1507P/machine-learning-skill-programs/blob/main/program%202\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "cBImGdyp8vKZ",
+        "outputId": "dc7abd27-2105-452f-f558-ddfdb498374e"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5 <class 'int'>\n",
+            "3.14 <class 'float'>\n",
+            "CGPA <class 'str'>\n",
+            "True <class 'bool'>\n"
+          ]
+        }
+      ],
+      "source": [
+        "# Variables\n",
+        "x = 5\n",
+        "y = 3.14\n",
+        "name = \"CGPA\"\n",
+        "is_placed = True\n",
+        "\n",
+        "# Display value and data type\n",
+        "print(x, type(x))\n",
+        "print(y, type(y))\n",
+        "print(name, type(name))\n",
+        "print(is_placed, type(is_placed))"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# ARITHMETIC OPERATORS\n",
+        "\n",
+        "a = 11\n",
+        "b = 2\n",
+        "\n",
+        "print(\"a + b =\", a + b)      # Addition\n",
+        "print(\"a - b =\", a - b)      # Subtraction\n",
+        "print(\"a * b =\", a * b)      # Multiplication\n",
+        "print(\"a / b =\", a / b)      # Division (always gives a float)\n",
+        "print(\"a ** 2 =\", a ** 2)    # Exponent (a squared)\n",
+        "\n",
+        "# COMPARISON OPERATORS\n",
+        "\n",
+        "cgpa = 8.4\n",
+        "\n",
+        "print(\"cgpa == 8.4 :\", cgpa == 8.4)   # Equality check\n",
+        "print(\"cgpa > 8    :\", cgpa > 8)      # Greater than\n",
+        "print(\"cgpa < 6    :\", cgpa < 6)      # Less than\n",
+        "\n",
+        "# LOGICAL OPERATORS\n",
+        "\n",
+        "attendance = 85\n",
+        "\n",
+        "placed = (cgpa > 8) and (attendance > 80)\n",
+        "\n",
+        "print(\"Placed :\", placed)   # Both conditions must be True\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "J_Axve5K-Hqz",
+        "outputId": "fdcfe6fa-6581-4e8d-cb3f-25f2bb1e4468"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "a + b = 13\n",
+            "a - b = 9\n",
+            "a * b = 22\n",
+            "a / b = 5.5\n",
+            "a ** 2 = 121\n",
+            "cgpa == 8.4 : True\n",
+            "cgpa > 8    : True\n",
+            "cgpa < 6    : False\n",
+            "Placed : True\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
